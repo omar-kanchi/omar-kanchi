@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Omar López Kanchi
 
-<!--
-**omar-kanchi/omar-kanchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SCADA & BMS Application Engineer based in Mexico.
 
-Here are some ideas to get you started:
+I develop monitoring and automation solutions for mission-critical data centers, combining industrial communications, reusable SCADA architectures and Python automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Ignition Perspective · UDTs · Alarms · Historian
+- Python · SQL · GCL+
+- BACnet · Modbus TCP/RTU
+- Delta Controls · Siemens Desigo CC
+
+## Areas of Interest
+- Scalable SCADA and BMS architectures
+- Automation of controller configuration
+- Energy management and industrial communications
+
+## Connect with me
+[LinkedIn](https://mx.linkedin.com/in/omar-l%C3%B3pez-kanchi-a5b420200)
